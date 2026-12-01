@@ -9,7 +9,7 @@
         aria-labelledby="descId"
       >
         <title id="titleId">Pratik Kataria's GitHub Stats, Rank: A-</title>
-        <desc id="descId">Total Stars Earned: 2, Total Commits  (last year) : 1289, Total PRs: 835, Total Issues: 105, Contributed to (last year): 6</desc>
+        <desc id="descId">Total Stars Earned: 2, Total Commits  (last year) : 1299, Total PRs: 835, Total Issues: 105, Contributed to (last year): 6</desc>
         <style>
           .header {
             font: 600 18px 'Segoe UI', Ubuntu, Sans-Serif;
@@ -73,7 +73,7 @@
         stroke-dashoffset: 251.32741228718345;
       }
       to {
-        stroke-dashoffset: 90.9239996668944;
+        stroke-dashoffset: 90.89187366248963;
       }
     }
   
